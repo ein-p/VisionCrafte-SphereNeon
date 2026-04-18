@@ -1,0 +1,78 @@
+Code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VisionCrafte Sphere</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #0d1a16;
+        font-family: Arial, sans-serif;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+    }
+
+    .logo {
+        width: 220px;
+        margin-bottom: 25px;
+        animation: glowPulse 3s infinite alternate;
+    }
+
+    @keyframes glowPulse {
+        from { filter: drop-shadow(0 0 10px #4de0c9); }
+        to { filter: drop-shadow(0 0 25px #ff66cc); }
+    }
+
+    h1 {
+        font-size: 2.4rem;
+        letter-spacing: 2px;
+        margin: 0;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+        font-weight: 300;
+        margin-top: 10px;
+        color: #b8e0d4;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 35px;
+        padding: 12px 28px;
+        border: 1px solid #4de0c9;
+        border-radius: 6px;
+        color: #4de0c9;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #4de0c9;
+        color: #0d1a16;
+    }
+</style>
+</head>
+
+<body>
+
+<div>
+    <img src="logo.png" class="logo" alt="VisionCrafte Sphere Logo">
+
+    <h1>VISIONCRAFTE SPHERE</h1>
+    <h2>Digital Media & AI Studio</h2>
+
+    <a href="#" class="btn">Explore the Sphere →</a>
+</div>
+
+</body>
+</html>
